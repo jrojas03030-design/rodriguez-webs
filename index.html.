@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rodriguez Webs | Websites That Grow Your Business</title>
+<meta name="description" content="Rodriguez Webs creates modern, professional websites that help businesses grow online.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#080d18;color:#f5f7ff;line-height:1.6}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #202a3b}
+.logo{font-size:23px;font-weight:900;color:#a8ff60}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{padding:100px 7%;text-align:center;background:radial-gradient(ellipse at top,#172c3c,#080d18 65%)}
+.tag{color:#a8ff60;font-weight:bold;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.08;margin:22px auto;max-width:850px}
+h1 span{color:#a8ff60}
+.hero p{color:#b7c2d4;max-width:600px;margin:0 auto 30px;font-size:18px}
+.btn{display:inline-block;background:#a8ff60;color:#08100a;padding:14px 25px;border-radius:9px;text-decoration:none;font-weight:bold}
+.btn:hover{background:#c3ff91}
+section{padding:75px 7%}
+.section-title{text-align:center;font-size:36px;margin-bottom:12px}
+.sub{text-align:center;color:#aab5c8;margin:0 auto 40px;max-width:600px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#111a2a;border:1px solid #26344a;border-radius:15px;padding:27px}
+.card h3{color:#a8ff60;margin-bottom:12px}
+.card p{color:#b7c2d4}
+.number{font-size:30px;margin-bottom:12px}
+.steps{max-width:750px;margin:auto}
+.step{padding:20px 0;border-bottom:1px solid #26344a}
+.step strong{color:#a8ff60}
+.price{font-size:30px;color:#a8ff60;font-weight:bold;margin:12px 0}
+.contact{background:#111a2a;border-radius:18px;padding:35px;max-width:650px;margin:auto}
+input,textarea,select{width:100%;padding:14px;margin:9px 0 17px;border:1px solid #35445c;border-radius:8px;background:#080d18;color:white;font:inherit}
+button{border:0;cursor:pointer;font-size:16px}
+footer{text-align:center;padding:30px;color:#8492a8;border-top:1px solid #26344a}
+a{transition:.2s}
+@media(max-width:600px){nav a{margin-left:9px;font-size:12px}.hero{padding:75px 6%}section{padding:60px 6%}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">RODRIGUEZ WEBS.</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="tag">YOUR BUSINESS. YOUR NEXT LEVEL.</div>
+<h1>We build websites that make your business <span>stand out.</span></h1>
+<p>Modern, professional websites designed to help businesses attract customers, build trust, and grow online.</p>
+<a class="btn" href="#contact">Let's Build Your Website →</a>
+</div>
+
+<section id="services">
+<h2 class="section-title">What We Do</h2>
+<p class="sub">Everything your business needs to make a strong first impression online.</p>
+<div class="cards">
+<div class="card">
+<div class="number">✦</div>
+<h3>Website Design</h3>
+<p>Beautiful, modern websites built around your brand and business.</p>
+</div>
+<div class="card">
+<div class="number">⌘</div>
+<h3>Mobile Friendly</h3>
+<p>Websites that look great and work smoothly on phones, tablets, and computers.</p>
+</div>
+<div class="card">
+<div class="number">↗</div>
+<h3>Business Growth</h3>
+<p>Help customers discover your services and contact your business online.</p>
+</div>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">Why Rodriguez Webs?</h2>
+<p class="sub">We believe every business deserves a professional online presence.</p>
+<div class="cards">
+<div class="card">
+<h3>Modern Design</h3>
+<p>Clean layouts and professional styles that make your brand memorable.</p>
+</div>
+<div class="card">
+<h3>Built For You</h3>
+<p>Your website is designed around your goals, services, and customers.</p>
+</div>
+<div class="card">
+<h3>Personal Support</h3>
+<p>Clear communication and help throughout the website-building process.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">How It Works</h2>
+<p class="sub">Getting your business online is simple.</p>
+<div class="steps">
+<div class="step"><strong>01 — Tell Us Your Vision</strong><p>Share your business details and what you want your website to do.</p></div>
+<div class="step"><strong>02 — We Design</strong><p>We create a website that fits your business and style.</p></div>
+<div class="step"><strong>03 — Review</strong><p>You review the design and request changes.</p></div>
+<div class="step"><strong>04 — Launch</strong><p>Your website is ready to go online!</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Let's Work Together</h2>
+<p class="sub">Ready to give your business a website? Tell us about your project.</p>
+<div class="contact">
+<form action="mailto:rodriguez.webs14@gmail.com" method="post" enctype="text/plain">
+<label>Your Name</label>
+<input name="Name" placeholder="Enter your name" required>
+<label>Business Name</label>
+<input name="Business" placeholder="Your business name">
+<label>Email Address</label>
+<input type="email" name="Email" placeholder="Your email" required>
+<label>What kind of website do you need?</label>
+<select name="Website Type">
+<option>Business Website</option>
+<option>Portfolio Website</option>
+<option>Online Store</option>
+<option>Other</option>
+</select>
+<label>Tell us about your project</label>
+<textarea name="Message" rows="5" placeholder="Describe your ideas..."></textarea>
+<button class="btn" type="submit">Send Project Request →</button>
+</form>
+<p style="margin-top:20px;color:#aab5c8">Or email us directly: rodriguez.webs14@gmail.com</p>
+</div>
+</section>
+</main>
+
+<footer>
+<p><strong style="color:#a8ff60">RODRIGUEZ WEBS.</strong></p>
+<p>Building your business's future online.</p>
+<p>© 2026 Rodriguez Webs. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
